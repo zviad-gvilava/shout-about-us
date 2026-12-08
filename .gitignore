@@ -1,0 +1,9 @@
+.DS_Store
+
+# IDE and local tool settings, at any depth
+.idea/
+.claude/
+
+# Environment files, at any depth (the empty template stays)
+.env*
+!.env.example
